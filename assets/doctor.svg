@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="386" viewBox="0 0 900 386" role="img" aria-labelledby="t d">
+<title id="t">flutter doctor</title>
+<desc id="d">A terminal running flutter doctor, rewritten as a profile. Flutter: Android and iOS apps since 2023. Kotlin platform channels. AR with ARCore. State: Provider, GetX, BLoC, Riverpod. Backend: Firebase, Node.js, REST. Tooling: Claude Code and Cursor. Warning: work repos are private, everything below is a side project.</desc>
+<style>
+.sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.ln { animation: show .35s ease-out both; }
+@keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+.blink { animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+</style>
+
+<defs>
+  <clipPath id="type"><rect x="30" y="56" height="32" width="0">
+    <animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0" dur=".9s" begin="0.2s" fill="freeze" calcMode="discrete"/>
+  </rect></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="385" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 40 H899.5" stroke="#30363d"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+<text class="mono" x="450.0" y="25" font-size="13" fill="#6e7681" text-anchor="middle">sairaj@mumbai: ~/profile</text>
+<g clip-path="url(#type)">
+  <text class="mono" x="32" y="78" font-size="15" textLength="144.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> flutter doctor</tspan></text>
+</g>
+<text class="mono ln" style="animation-delay:1.25s" x="32" y="107" font-size="15" fill="#8b949e">Doctor summary (to see all details, run flutter doctor -v):</text>
+<text class="mono ln" style="animation-delay:1.57s" x="32" y="136" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Flutter</tspan><tspan fill="#c9d1d9">: Android and iOS apps, shipping since 2023</tspan></text>
+<text class="mono ln" style="animation-delay:1.89s" x="32" y="165" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Kotlin</tspan><tspan fill="#c9d1d9">: platform channels for the parts Flutter can't reach</tspan></text>
+<text class="mono ln" style="animation-delay:2.21s" x="32" y="194" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">AR</tspan><tspan fill="#c9d1d9">: ARCore, 3D models placed on real surfaces</tspan></text>
+<text class="mono ln" style="animation-delay:2.53s" x="32" y="223" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">State</tspan><tspan fill="#c9d1d9">: Provider, GetX, BLoC, Riverpod</tspan></text>
+<text class="mono ln" style="animation-delay:2.85s" x="32" y="252" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Backend</tspan><tspan fill="#c9d1d9">: Firebase, Node.js, REST APIs</tspan></text>
+<text class="mono ln" style="animation-delay:3.17s" x="32" y="281" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Tooling</tspan><tspan fill="#c9d1d9">: Claude Code and Cursor, every day</tspan></text>
+<text class="mono ln" style="animation-delay:3.49s" x="32" y="310" font-size="15"><tspan fill="#d29922" font-weight="700">[!]</tspan> <tspan fill="#e6c07b">Work repos are private. Everything below is a side project.</tspan></text>
+<text class="mono ln" style="animation-delay:3.81s" x="32" y="339" font-size="15" fill="#d29922">! Doctor found issues in 1 category.</text>
+<text class="mono ln" style="animation-delay:4.16s" x="32" y="368" font-size="15" fill="#3fb950">$</text>
+<g class="ln" style="animation-delay:4.16s"><rect class="blink" x="46" y="354" width="9" height="18" fill="#8b949e"/></g>
+
+</svg>

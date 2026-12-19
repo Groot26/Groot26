@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-labelledby="t d">
+<title id="t">Flutter_AR_module</title>
+<desc id="d">A camera view of a floor grid. Feature points appear, a placement ring pulses, then a 3D cube drops onto the surface and gets a 'placed' tag.</desc>
+<style>
+.sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.cyc { animation-duration: 7s; animation-iteration-count: infinite; animation-fill-mode: both; }
+.dot { animation-name: dot; }
+@keyframes dot { 0% { opacity: 0; } 5% { opacity: 1; } 18% { opacity: .9; } 26%, 100% { opacity: 0; } }
+.ret { animation-name: ret; transform-box: fill-box; transform-origin: center; }
+@keyframes ret { 0%, 10% { opacity: 0; transform: scale(.6); } 16% { opacity: 1; transform: scale(1.08); } 20%, 30% { opacity: 1; transform: scale(1); } 36%, 100% { opacity: 0; transform: scale(1.2); } }
+.cube { animation-name: drop; }
+@keyframes drop {
+  0%, 26% { opacity: 0; transform: translateY(-150px); animation-timing-function: cubic-bezier(.5,0,1,.6); }
+  27% { opacity: 1; transform: translateY(-150px); animation-timing-function: cubic-bezier(.5,0,1,.6); }
+  36% { transform: translateY(0); animation-timing-function: ease-out; }
+  40% { transform: translateY(-12px); animation-timing-function: ease-in; }
+  44%, 88% { opacity: 1; transform: translateY(0); }
+  95%, 100% { opacity: 0; transform: translateY(0); }
+}
+.shadow { animation-name: shadow; transform-box: fill-box; transform-origin: center; }
+@keyframes shadow { 0%, 26% { opacity: 0; transform: scale(.3); } 36%, 88% { opacity: .55; transform: scale(1); } 95%, 100% { opacity: 0; } }
+.tag { animation-name: tag; }
+@keyframes tag { 0%, 46% { opacity: 0; transform: translateY(6px); } 52%, 86% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; } }
+</style>
+
+<defs><clipPath id="view"><rect x="1" y="50" width="438" height="249" rx="15"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="439" height="299" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text class="mono" x="24" y="36" font-size="16" font-weight="700" fill="#e6edf3">Flutter_AR_module</text>
+<text class="sans" x="416" y="36" font-size="13" fill="#8b949e" text-anchor="end">ARCore · Riverpod</text>
+<g clip-path="url(#view)">
+  <g stroke="#13B9FD" stroke-opacity=".22" fill="none"><path d="M20 158.0 H420" /><path d="M20 164.0 H420" /><path d="M20 177.5 H420" /><path d="M20 196.8 H420" /><path d="M20 221.2 H420" /><path d="M20 250.4 H420" /><path d="M20 284.0 H420" /><path d="M107.7 158 L-200.0 284" /><path d="M126.4 158 L-130.0 284" /><path d="M145.1 158 L-60.0 284" /><path d="M163.8 158 L10.0 284" /><path d="M182.6 158 L80.0 284" /><path d="M201.3 158 L150.0 284" /><path d="M220.0 158 L220.0 284" /><path d="M238.7 158 L290.0 284" /><path d="M257.4 158 L360.0 284" /><path d="M276.2 158 L430.0 284" /><path d="M294.9 158 L500.0 284" /><path d="M313.6 158 L570.0 284" /><path d="M332.3 158 L640.0 284" /></g>
+  <circle class="cyc dot" style="animation-delay:0.46s" cx="167.1" cy="185.7" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.26s" cx="91.7" cy="225.7" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.03s" cx="87.4" cy="222.8" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.06s" cx="200.1" cy="177.3" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.09s" cx="197.4" cy="256.0" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.66s" cx="137.0" cy="235.3" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.68s" cx="243.1" cy="211.3" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.20s" cx="84.0" cy="259.3" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.22s" cx="113.3" cy="182.3" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.41s" cx="314.8" cy="188.8" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.38s" cx="261.7" cy="208.7" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.14s" cx="88.8" cy="176.2" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.22s" cx="274.1" cy="214.5" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.21s" cx="245.7" cy="217.1" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.17s" cx="308.3" cy="242.7" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.61s" cx="242.3" cy="224.6" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.69s" cx="288.8" cy="199.9" r="2" fill="#e6edf3"/><circle class="cyc dot" style="animation-delay:0.53s" cx="105.4" cy="213.5" r="2" fill="#e6edf3"/>
+  <g class="cyc ret" style="animation-delay:0s">
+    <ellipse cx="220" cy="238" rx="50" ry="15" fill="none" stroke="#47C5FB" stroke-width="2"/>
+    <ellipse cx="220" cy="238" rx="5" ry="1.8" fill="#47C5FB"/>
+  </g>
+  <ellipse class="cyc shadow" cx="220" cy="240" rx="40" ry="11" fill="#000000"/>
+  <g class="cyc cube">
+    <polygon points="187.1,181.0 220,200 220,238 187.1,219.0" fill="#0a7bc2"/>
+    <polygon points="252.9,181.0 220,200 220,238 252.9,219.0" fill="#02569B"/>
+    <polygon points="220,162 252.9,181.0 220,200 187.1,181.0" fill="#47C5FB"/>
+    <path d="M220 200 V238" stroke="#ffffff" stroke-opacity=".25"/>
+  </g>
+  <g class="cyc tag">
+    <rect x="258" y="132" width="104" height="24" rx="12" fill="#161b22" stroke="#30363d"/>
+    <circle cx="272" cy="144" r="4" fill="#3fb950"/>
+    <text class="mono" x="282" y="148" font-size="11" fill="#c9d1d9">placed</text>
+    <path d="M258 150 L234 170" stroke="#30363d"/>
+  </g>
+</g>
+<g stroke="#8b949e" stroke-width="2" fill="none" stroke-linecap="round"><path d="M24 74 V56 H42" /><path d="M416 74 V56 H398" /><path d="M24 266 V284 H42" /><path d="M416 266 V284 H398" /></g>
+
+</svg>

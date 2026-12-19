@@ -1,27 +1,64 @@
-![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
-<h1 align="center">Hi 👋, I'm Sairaj Morajkar</h1>
-<h3 align="center">A dedicated Flutter developer with experience in Android/ IOS, Web, and Desktop development from India</h3>
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:679/1*zVnWJtyGOX_kUIDm6ccCfQ.gif">
+<img src="assets/header.svg" width="100%" alt="Sairaj Morajkar. Flutter developer in Mumbai.">
 
-- 🔭 I’m currently working on **MediCare**
-
-- 🌱 I’m currently learning **Nexj.js**
-
-- 💬 Ask me about **Flutter**
-
-- 📫 How to reach me **saimorajkar123@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sairaj-morajkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sairaj-morajkar" height="30" width="40" /></a>
-<a href="https://instagram.com/sai._.morajkar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sai._.morajkar" height="30" width="40" /></a>
+<p align="center">
+I build Android and iOS apps in Flutter, and write the Kotlin side myself when an app needs something Flutter can't do on its own. Lately that has mostly meant AR.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<img src="assets/doctor.svg" width="100%" alt="flutter doctor, profile edition. Flutter: Android and iOS apps since 2023. Kotlin: platform channels. AR: ARCore. State: Provider, GetX, BLoC, Riverpod. Backend: Firebase, Node.js, REST APIs. Tooling: Claude Code and Cursor. Warning: work repos are private, everything below is a side project.">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=groot26&show_icons=true&locale=en&layout=compact" alt="groot26" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase,nodejs,mongodb,mysql,git,figma" alt="Flutter, Dart, Kotlin, Android Studio, Firebase, Node.js, MongoDB, MySQL, Git, Figma">
+</p>
 
+## Side projects
 
+The phones show real screens from the apps. The two cards under them are animated sketches of what the other two do.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=groot26&" alt="groot26" /></p>
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Groot26/Buzz-Delivery"><img src="assets/buzz-delivery.gif" width="250" alt="Buzz-Delivery screens: restaurant list, menu, cart, payment options, order placed"></a>
+      <br><br>
+      <a href="https://github.com/Groot26/Buzz-Delivery"><b>Buzz-Delivery</b></a>
+      <br>
+      Food ordering that ends in a Razorpay checkout. BLoC, with tests for the cart and home screens.
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Groot26/TMDB"><img src="assets/tmdb.gif" width="250" alt="TMDB app screens: trending movies, a title's details, where to stream it, login"></a>
+      <br><br>
+      <a href="https://github.com/Groot26/TMDB"><b>TMDB</b></a>
+      <br>
+      Movies and TV from the TMDB API, plus which streaming services in India carry each title. GetX and Dio.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Groot26/tiffin-tracker"><img src="assets/tiffin-tracker.svg" width="400" alt="A month calendar filling in with veg and non-veg days, then the month's tiffin bill"></a>
+      <br><br>
+      <a href="https://github.com/Groot26/tiffin-tracker"><b>tiffin-tracker</b></a>
+      <br>
+      Mark each day veg, non-veg or skipped, and the month's bill adds itself up. GetX and Hive, all on the phone.
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Groot26/Flutter_AR_module"><img src="assets/ar-module.svg" width="400" alt="A 3D cube dropping onto a detected floor plane in AR"></a>
+      <br><br>
+      <a href="https://github.com/Groot26/Flutter_AR_module"><b>Flutter_AR_module</b></a>
+      <br>
+      Places 3D models on real surfaces with ARCore. Riverpod, a clean-architecture split, and models cached after the first load.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+Also here: <a href="https://github.com/Groot26/Inventory-flutter-desktop">Inventory-flutter-desktop</a>, an inventory and billing app for Flutter desktop backed by Firestore.
+</p>
+
+## Say hi
+
+<p align="center">
+  <a href="mailto:saimorajkar123@gmail.com"><img src="assets/btn-email.svg" alt="email: saimorajkar123@gmail.com"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sairaj-morajkar/"><img src="assets/btn-linkedin.svg" alt="LinkedIn: sairaj-morajkar"></a>&nbsp;
+  <a href="https://dafolio.com/sai-morajkar"><img src="assets/btn-portfolio.svg" alt="Portfolio: dafolio.com/sai-morajkar"></a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="Performing hot reload... Reloaded 1 of 1 libraries in 287ms.">
