@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="386" viewBox="0 0 900 386" role="img" aria-labelledby="t d">
 <title id="t">flutter doctor</title>
-<desc id="d">A terminal running flutter doctor, rewritten as a profile. Flutter: Android and iOS apps since 2023. Kotlin platform channels. AR with ARCore. State: Provider, GetX, BLoC, Riverpod. Backend: Firebase, Node.js, REST. Tooling: Claude Code and Cursor. Warning: work repos are private, everything below is a side project.</desc>
+<desc id="d">A terminal running flutter doctor, rewritten as a profile. Flutter: Android and iOS apps since 2023. Kotlin platform channels. AR with ARCore. State: Provider, GetX, BLoC, Riverpod. Backend: Firebase, Node.js, REST. Tooling: Claude Code and Cursor. Warning: work and client repos are private, so the client apps below are shown as clips.</desc>
 <style>
 .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
@@ -31,7 +31,7 @@
 <text class="mono ln" style="animation-delay:2.53s" x="32" y="223" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">State</tspan><tspan fill="#c9d1d9">: Provider, GetX, BLoC, Riverpod</tspan></text>
 <text class="mono ln" style="animation-delay:2.85s" x="32" y="252" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Backend</tspan><tspan fill="#c9d1d9">: Firebase, Node.js, REST APIs</tspan></text>
 <text class="mono ln" style="animation-delay:3.17s" x="32" y="281" font-size="15"><tspan fill="#3fb950" font-weight="700">[✓]</tspan> <tspan fill="#e6edf3" font-weight="600">Tooling</tspan><tspan fill="#c9d1d9">: Claude Code and Cursor, every day</tspan></text>
-<text class="mono ln" style="animation-delay:3.49s" x="32" y="310" font-size="15"><tspan fill="#d29922" font-weight="700">[!]</tspan> <tspan fill="#e6c07b">Work repos are private. Everything below is a side project.</tspan></text>
+<text class="mono ln" style="animation-delay:3.49s" x="32" y="310" font-size="15"><tspan fill="#d29922" font-weight="700">[!]</tspan> <tspan fill="#e6c07b">Work and client repos are private, so the client apps below are clips.</tspan></text>
 <text class="mono ln" style="animation-delay:3.81s" x="32" y="339" font-size="15" fill="#d29922">! Doctor found issues in 1 category.</text>
 <text class="mono ln" style="animation-delay:4.16s" x="32" y="368" font-size="15" fill="#3fb950">$</text>
 <g class="ln" style="animation-delay:4.16s"><rect class="blink" x="46" y="354" width="9" height="18" fill="#8b949e"/></g>

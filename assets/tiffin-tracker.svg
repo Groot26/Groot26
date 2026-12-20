@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-labelledby="t d">
-<title id="t">tiffin-tracker</title>
+<title id="t">Tiffin Tracker</title>
 <desc id="d">A December calendar fills in day by day: green for veg, red for non-veg, grey for no tiffin. Then the bill appears: 14 veg at 80 rupees plus 9 non-veg at 100 rupees, 2,020 rupees for the month.</desc>
 <style>
 .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
@@ -18,7 +18,7 @@
 </style>
 
 <rect x="0.5" y="0.5" width="439" height="299" rx="16" fill="#0d1117" stroke="#30363d"/>
-<text class="mono" x="24" y="40" font-size="16" font-weight="700" fill="#e6edf3">tiffin-tracker</text>
+<text class="mono" x="24" y="40" font-size="16" font-weight="700" fill="#e6edf3">Tiffin Tracker</text>
 <text class="sans" x="416" y="40" font-size="13" fill="#8b949e" text-anchor="end">December 2026</text>
 <text class="mono" x="38.0" y="72" font-size="11" fill="#6e7681" text-anchor="middle">M</text>
 <text class="mono" x="72.0" y="72" font-size="11" fill="#6e7681" text-anchor="middle">T</text>

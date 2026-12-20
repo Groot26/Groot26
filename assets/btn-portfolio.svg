@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="305.4" height="40" viewBox="0 0 305.4 40" role="img" aria-labelledby="t d">
-<title id="t">portfolio: dafolio.com/sai-morajkar</title>
-<desc id="d">portfolio: dafolio.com/sai-morajkar</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="250.8" height="40" viewBox="0 0 250.8 40" role="img" aria-labelledby="t d">
+<title id="t">portfolio: groot26.github.io</title>
+<desc id="d">portfolio: groot26.github.io</desc>
 <style>
 .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 
-<defs><clipPath id="c"><rect x="0" y="0" width="305.4" height="40" rx="10"/></clipPath></defs>
+<defs><clipPath id="c"><rect x="0" y="0" width="250.8" height="40" rx="10"/></clipPath></defs>
 <g clip-path="url(#c)">
-  <rect width="305.4" height="40" fill="#0d1117"/>
+  <rect width="250.8" height="40" fill="#0d1117"/>
   <rect width="92.2" height="40" fill="#8fd3ff"/>
 </g>
-<rect x="0.5" y="0.5" width="304.4" height="39" rx="10" fill="none" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="249.8" height="39" rx="10" fill="none" stroke="#30363d"/>
 <text class="mono" x="11" y="24.5" font-size="13" font-weight="700" fill="#0d1117" textLength="70.2" lengthAdjust="spacingAndGlyphs">portfolio</text>
-<text class="mono" x="105.2" y="24.5" font-size="13" fill="#e6edf3" textLength="187.2" lengthAdjust="spacingAndGlyphs">dafolio.com/sai-morajkar</text>
+<text class="mono" x="105.2" y="24.5" font-size="13" fill="#e6edf3" textLength="132.6" lengthAdjust="spacingAndGlyphs">groot26.github.io</text>
 
 </svg>

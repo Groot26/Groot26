@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300" role="img" aria-labelledby="t d">
-<title id="t">Flutter_AR_module</title>
+<title id="t">AR Model Placer</title>
 <desc id="d">A camera view of a floor grid. Feature points appear, a placement ring pulses, then a 3D cube drops onto the surface and gets a 'placed' tag.</desc>
 <style>
 .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
@@ -28,7 +28,7 @@
 
 <defs><clipPath id="view"><rect x="1" y="50" width="438" height="249" rx="15"/></clipPath></defs>
 <rect x="0.5" y="0.5" width="439" height="299" rx="16" fill="#0d1117" stroke="#30363d"/>
-<text class="mono" x="24" y="36" font-size="16" font-weight="700" fill="#e6edf3">Flutter_AR_module</text>
+<text class="mono" x="24" y="36" font-size="16" font-weight="700" fill="#e6edf3">AR Model Placer</text>
 <text class="sans" x="416" y="36" font-size="13" fill="#8b949e" text-anchor="end">ARCore · Riverpod</text>
 <g clip-path="url(#view)">
   <g stroke="#13B9FD" stroke-opacity=".22" fill="none"><path d="M20 158.0 H420" /><path d="M20 164.0 H420" /><path d="M20 177.5 H420" /><path d="M20 196.8 H420" /><path d="M20 221.2 H420" /><path d="M20 250.4 H420" /><path d="M20 284.0 H420" /><path d="M107.7 158 L-200.0 284" /><path d="M126.4 158 L-130.0 284" /><path d="M145.1 158 L-60.0 284" /><path d="M163.8 158 L10.0 284" /><path d="M182.6 158 L80.0 284" /><path d="M201.3 158 L150.0 284" /><path d="M220.0 158 L220.0 284" /><path d="M238.7 158 L290.0 284" /><path d="M257.4 158 L360.0 284" /><path d="M276.2 158 L430.0 284" /><path d="M294.9 158 L500.0 284" /><path d="M313.6 158 L570.0 284" /><path d="M332.3 158 L640.0 284" /></g>
