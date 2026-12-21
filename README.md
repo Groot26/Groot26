@@ -3,7 +3,7 @@
 <p align="center">
 I build Android and iOS apps in Flutter, and write the Kotlin side myself when an app needs something Flutter can't do on its own. Lately that has mostly meant AR.
 <br>
-The longer version is on my site: <a href="https://groot26.github.io/">groot26.github.io</a>
+The longer version is on my site: <a href="https://groot26.vercel.app/">groot26.vercel.app</a> 
 </p>
 
 <img src="assets/doctor.svg" width="100%" alt="flutter doctor, profile edition. Flutter: Android and iOS apps since 2023. Kotlin: platform channels. AR: ARCore. State: Provider, GetX, BLoC, Riverpod. Backend: Firebase, Node.js, REST APIs. Tooling: Claude Code and Cursor. Warning: work and client repos are private, so the client apps below are shown as clips.">
